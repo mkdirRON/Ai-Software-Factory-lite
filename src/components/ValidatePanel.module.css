@@ -1,0 +1,113 @@
+.metricsRow {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 1rem;
+}
+
+.loadingRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--color-text-muted);
+  padding: 8px 0;
+}
+
+.scenarioList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.scenarioItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.scenarioItem:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.iconWrap {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+  margin-top: 1px;
+}
+
+.scenarioBody {
+  flex: 1;
+  min-width: 0;
+}
+
+.scenarioText {
+  font-size: 13px;
+  color: var(--color-text);
+  line-height: 1.5;
+}
+
+.expected {
+  font-size: 12px;
+  color: var(--color-text-hint);
+  margin-top: 3px;
+  line-height: 1.4;
+}
+
+.verdict {
+  font-size: 12px;
+  margin-top: 4px;
+  line-height: 1.4;
+  font-style: italic;
+}
+
+.verdictPass {
+  color: var(--color-success);
+}
+
+.verdictFail {
+  color: var(--color-danger);
+}
+
+.summary {
+  padding: 12px 16px;
+  border-radius: var(--radius-md);
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 1rem;
+  border: 1px solid transparent;
+}
+
+.summarySuccess {
+  background: var(--color-success-bg);
+  color: var(--color-success);
+  border-color: rgba(59, 109, 17, 0.2);
+}
+
+.summaryWarning {
+  background: var(--color-warning-bg);
+  color: var(--color-warning);
+  border-color: rgba(133, 79, 11, 0.2);
+}
+
+.summaryDanger {
+  background: var(--color-danger-bg);
+  color: var(--color-danger);
+  border-color: rgba(163, 45, 45, 0.2);
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}

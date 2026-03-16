@@ -1,0 +1,103 @@
+.spinner {
+  display: inline-block;
+  border: 2px solid var(--color-border);
+  border-top-color: var(--color-accent);
+  border-radius: 50%;
+  animation: spin 0.65s linear infinite;
+  flex-shrink: 0;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 18px;
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  font-weight: 500;
+  transition: opacity 0.15s, background 0.15s, transform 0.1s;
+  border: 1px solid transparent;
+  white-space: nowrap;
+}
+.btn:active { transform: scale(0.98); }
+.btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+.btn_primary {
+  background: var(--color-accent);
+  color: #fff;
+  border-color: var(--color-accent);
+}
+.btn_primary:hover:not(:disabled) { background: var(--color-accent-hover); }
+
+.btn_secondary {
+  background: transparent;
+  color: var(--color-text-muted);
+  border-color: var(--color-border-strong);
+}
+.btn_secondary:hover:not(:disabled) { background: var(--color-surface-2); }
+
+.btn_ghost {
+  background: transparent;
+  color: var(--color-text-muted);
+  border-color: transparent;
+  padding: 6px 10px;
+}
+.btn_ghost:hover:not(:disabled) { background: var(--color-surface-2); color: var(--color-text); }
+
+.card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.sectionLabel {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--color-text-hint);
+  margin-bottom: 10px;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 500;
+  padding: 2px 8px;
+  border-radius: 100px;
+}
+.badge_neutral { background: var(--color-surface-2); color: var(--color-text-muted); }
+.badge_success { background: var(--color-success-bg); color: var(--color-success); }
+.badge_danger  { background: var(--color-danger-bg);  color: var(--color-danger); }
+.badge_warning { background: var(--color-warning-bg); color: var(--color-warning); }
+.badge_accent  { background: var(--color-accent-bg);  color: var(--color-accent-text); }
+
+.errorBox {
+  background: var(--color-danger-bg);
+  color: var(--color-danger);
+  border: 1px solid rgba(163, 45, 45, 0.25);
+  border-radius: var(--radius-md);
+  padding: 10px 14px;
+  font-size: 13px;
+  margin-bottom: 1rem;
+}
+
+.metricCard {
+  flex: 1;
+  background: var(--color-surface-2);
+  border-radius: var(--radius-md);
+  padding: 14px 12px;
+  text-align: center;
+}
+.metricVal {
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+.metricLabel {
+  font-size: 12px;
+  color: var(--color-text-hint);
+  margin-top: 2px;
+}
